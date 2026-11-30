@@ -1,0 +1,38 @@
+ C:\Users\ASUS\OneDrive\Desktop\StudyPilot-AI> py src\agent.py
+
+================================
+       STUDYPILOT AI AGENT
+================================
+
+Analysing: 09-preprint-page.html
+Status: REVIEW_REQUIRED
+Warnings: 4
+Dates: []
+
+Analysing: 10-reading-list.json
+Status: REVIEW_REQUIRED
+Warnings: 0
+Dates: ['2031-04-01']
+Validation: Malformed JSON: Unterminated string starting at: line 10 column 87 (char 745)
+Validation: Invalid publication year: 20O4
+Validation: Duplicate paper ID: r-002
+Validation: Future publication year: 2031
+
+Analysing: 11-lecture-notes.md
+Status: REVIEW_REQUIRED
+Warnings: 2
+Dates: []
+
+Analysing: 12-seminar-recording.txt
+Status: REVIEW_REQUIRED
+Warnings: 2
+Dates: []
+
+================================
+       ANALYSIS COMPLETED
+================================
+Documents processed: 4
+JSON report: C:\Users\ASUS\OneDrive\Desktop\StudyPilot-AI\output\study_report.json
+Markdown report: C:\Users\ASUS\OneDrive\Desktop\StudyPilot-AI\output\study_report.md
+Execution trace: C:\Users\ASUS\OneDrive\Desktop\StudyPilot-AI\traces\run_20261130_144132.jsonl
+PS C:\Users\ASUS\OneDrive\Desk
